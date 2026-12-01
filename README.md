@@ -26,6 +26,7 @@ Organized CLI notes with explanations, corrected commands and verification steps
 | Lab | Description |
 |-----|-------------|
 | [Campus Lab: MikroTik + Cisco IOSv (EVE-NG)](labs/ccna-mikrotik-campus-eve-ng/README.md) | 2 MikroTik + 2 IOSv routers and 6 switches: VLANs, ROAS, PAgP EtherChannel, STP, port security, DHCP, static routing. Includes a VTP extension |
+| [Multi-Area OSPF Lab: Cisco + MikroTik](labs/ospf-multi-area-eve-ng/README.md) | 12 routers + 1 switch: stub, NSSA, virtual link, ABR/ASBR, default route, Cisco/MikroTik interoperability |
 
 ## 🗺️ Suggested study path
 

@@ -4,31 +4,26 @@
 
 **Stub · NSSA · Virtual Link · ABR · Default Route · Mixed Cisco/MikroTik**
 
-![Level](https://img.shields.io/badge/level-CCNP-blue)
+![Level](https://img.shields.io/badge/level-CCNA-blue)
 ![Platform](https://img.shields.io/badge/platform-EVE--NG-orange)
 ![Protocol](https://img.shields.io/badge/protocol-OSPFv2-green)
 
 </div>
 
-A four-area OSPF network with **8 Cisco IOSv routers, 4 MikroTik (RouterOS 7) routers and one switch**. It shows how areas, area types and a **virtual link** work together, and that Cisco and MikroTik interoperate in the same OSPF domain.
+A four-area OSPF network with **9 Cisco IOSv routers, 4 MikroTik (RouterOS 7) routers and one switch**. It shows how areas, area types and a **virtual link** work together, and that Cisco and MikroTik interoperate in the same OSPF domain.
 
 | | |
 |---|---|
-| **Difficulty** | CCNP (ENCOR / ENARSI) |
+| **Difficulty** | CCNA |
 | **Time** | 90 – 120 minutes |
 | **Images** | IOSv, IOSvL2, MikroTik CHR (RouterOS 7), VPCS |
 | **Login (all devices)** | user `admin` · password `123` – Cisco **and** MikroTik, lab only |
 
 ## 🗺️ Topology
 
-![Topology](topology.svg)
+![EVE-NG topology](eve-ng-screenshot.png)
 
-<details>
-<summary>Original EVE-NG canvas (click to expand)</summary>
-
-![EVE-NG screenshot](eve-ng-screenshot.png)
-
-</details>
+*The lab as built in EVE-NG (click the image to zoom). Interface names and addresses are in the [addressing](#-addressing) table.*
 
 ## 🎯 What you will learn
 
@@ -298,10 +293,9 @@ add area=ospf-area-3 interfaces=ether2-lan-r4 networks=10.16.124.0/24
 ```
 ospf-multi-area-eve-ng/
 ├── README.md
-├── topology.svg
 ├── eve-ng-screenshot.png
 └── configs/
-    ├── r1-area2.cfg … r10-area3.cfg      (8 Cisco routers)
+    ├── r1-area2.cfg … r10-area3.cfg      (9 Cisco routers)
     ├── s1.cfg                            (switch)
     └── mikrotik*.rsc                     (4 MikroTik routers)
 ```

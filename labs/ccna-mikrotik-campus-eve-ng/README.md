@@ -21,14 +21,9 @@ A small campus network with **two MikroTik (RouterOS 7)** routers, **two Cisco I
 
 ## 🗺️ Topology
 
-![Topology](topology.svg)
+![EVE-NG topology](eve-ng-screenshot.png)
 
-<details>
-<summary>Original EVE-NG canvas (click to expand)</summary>
-
-![EVE-NG screenshot](eve-ng-screenshot.png)
-
-</details>
+*The lab as built in EVE-NG (click the image to zoom). Ports and addresses are in the [addressing plan](#-addressing-plan) and [cabling](#-cabling) tables.*
 
 ## 🎯 What you will learn
 
@@ -256,7 +251,6 @@ errdisable recovery interval 30
 ```
 ccna-mikrotik-campus-eve-ng/
 ├── README.md
-├── topology.svg
 ├── eve-ng-screenshot.png
 ├── extensions/
 │   └── vtp.md
